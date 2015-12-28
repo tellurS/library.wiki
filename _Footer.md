@@ -1,1 +1,1 @@
-[Индекс](https://github.com/tellurS/library/wiki)
+[Содержание wiki](https://github.com/tellurS/library/wiki)
