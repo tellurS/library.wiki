@@ -1,0 +1,1 @@
+[Индекс](https://github.com/tellurS/library/wiki)
