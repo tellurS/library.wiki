@@ -1,4 +1,5 @@
-https://github.com/tellurS/library/wiki/1.-.md
-https://github.com/tellurS/library/wiki/2.-Git
-https://github.com/tellurS/library/wiki/3.-JS
-https://github.com/tellurS/library/wiki/4.-TypeScript
+Содержание  
+[1..Md](https://github.com/tellurS/library/wiki/1.-.md)  
+[2.Git](https://github.com/tellurS/library/wiki/2.-Git)  
+[3.js](https://github.com/tellurS/library/wiki/3.-JS)  
+[4.TypeScript](https://github.com/tellurS/library/wiki/4.-TypeScript)  
