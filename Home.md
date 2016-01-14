@@ -8,3 +8,4 @@
 [7.Angular2](https://github.com/tellurS/library/wiki/7.-Angular2)  
 [8.RxJs](https://github.com/tellurS/library/wiki/8.-RxJs)  
 [9.SystemJs](https://github.com/tellurS/library/wiki/9.Systemjs)  
+[10. Protractor E2E](https://github.com/tellurS/library/wiki/10.-Protractor-E2E)
